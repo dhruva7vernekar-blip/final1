@@ -1,7 +1,6 @@
-def math_operation(a, b):
-    add = a + b
-    sub = a - b
-    mul = a * b
-    div = a / b
+from app import math_operation
 
-    return f"addition:{add}, subtraction:{sub}, multiplication:{mul}, division:{div}"
+def test_math_operation():
+    result = math_operation(4, 2)
+    expected = "addition: 6, subtraction: 2, multiplication: 8, division: 2.0"
+    assert result == expected
